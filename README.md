@@ -10,10 +10,6 @@ The website presents my personal profile, education, technical skills, projects,
 
 I am Ekram Mohammed, a 3rd-year student at Wollo University. I work as a Web Developer, have built a Hospital Management System, and I am an Arabic Language Expert.
 
-## Live Website
-
-[Visit My Portfolio](https://ekram68-star.github.io/ekram-portfolio/)
-
 ## Technologies Used
 
 - HTML5
